@@ -10,7 +10,7 @@ frameworks, and no CSS Grid. Flexbox only.
 
 ## Play
 
-- **Live site (GitHub Pages):** _added after first deploy_
+- **Live site (GitHub Pages):** <https://noobusesgithub.github.io/WebAppProgramming-FlexBox-Game/>
 - **Locally, static:** the game reads `public_files/js/levels.json` via `fetch`, which
   browsers block on the `file://` scheme — serve the folder instead of double-clicking
   `index.html`, e.g. `npx serve public_files` (or the VS Code "Live Server" extension).
